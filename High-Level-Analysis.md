@@ -1,7 +1,7 @@
 # User Personas
 
 ## Volunteers
-This will be overview of the volunteer type users. 
+This will be an overview of the volunteer type users. 
 <table>
     <tr>
         <th>Name:</th>
@@ -85,7 +85,7 @@ This will be overview of the volunteer type users.
 </table>
 
 ## Organizations
-This will be overview of the organization type users. 
+This will be an overview of the organization type users. 
 
 <table>
     <tr>
@@ -130,6 +130,6 @@ This will be overview of the organization type users.
 </table>
 
 ## Administrator
-This will be overview of the administrator type users. 
+This will be an overview of the administrator type users. 
 
 # Epics
