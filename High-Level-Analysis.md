@@ -1,7 +1,7 @@
 # User Personas
 
 ## Volunteers
-This will be an overview of the volunteer type users. 
+Volunteers are users looking to find information on volunteer organizations and discover opportunities which they can join. Volunteer can create profiles with their relevant information and achievements. They will be able to subscribe to specific organizations that they are interested in, and communicate with representatives from these organizations as well as other volunteers. 
 <table>
     <tr>
         <th>Name:</th>
@@ -85,7 +85,7 @@ This will be an overview of the volunteer type users.
 </table>
 
 ## Organizations
-This will be an overview of the organization type users. 
+Organizations create profile pages to describe their mission and illustrate their impact to prospective volunteers. They can post volunteer opportunities on a job board, which volunteers will be able to sign up for. Alternatively, they can search for volunteers with matching availability and skills. They will also be able to communicate with volunteers to help with onboarding them and coordinating their work.
 
 <table>
     <tr>
