@@ -8,8 +8,8 @@ This will be an overview of the volunteer type users.
         <td>Lisa</td>
     </tr>
     <tr>
-        <th>Photo:</th>
-        <td></td>
+        <th>Photo: </th>
+        <td> <img src= "https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/blob/develop/images/wiki/userpersona_lisa.jpg" alt="Head shot of Lisa, our user persona">  </td>
     </tr>
     <tr>
         <th>Quote:</th>
@@ -51,7 +51,7 @@ This will be an overview of the volunteer type users.
     </tr>
     <tr>
         <th>Photo:</th>
-        <td></td>
+        <td><img src="https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/blob/develop/images/wiki/userpersona_oliver.jpg" alt="Head shot of Oliver, our user persona"></td>
     </tr>
     <tr>
         <th>Quote:</th>
@@ -94,7 +94,7 @@ This will be an overview of the organization type users.
     </tr>
     <tr>
         <th>Photo:</th>
-        <td></td>
+        <td><img src="https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/blob/develop/images/wiki/userpersona_miriam.jpg" alt="Head shot of Miriam, our user persona"></td>
     </tr>
     <tr>
         <th>Quote:</th>
