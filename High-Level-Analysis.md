@@ -1,10 +1,8 @@
-# User Personas
-
-
-
-## High-Level Context Diagram
+# High-Level Context Diagram
 ![Context Diagram Template (2)](https://user-images.githubusercontent.com/43869961/218323702-56bb65da-b81f-48ba-a7e4-ffde8084283c.jpg)
 
+
+# User Personas
 
 ## Volunteers
 Volunteers can use our app to discover on volunteer organizations and opportunities which they can join. They can create profiles that list their relevant information and achievements, in the form of badges. Volunteers will be able to subscribe to specific organizations that they are interested in. They can also message representatives from organizations as well as other volunteers. 
