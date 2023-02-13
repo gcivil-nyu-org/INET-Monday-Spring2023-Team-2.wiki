@@ -192,7 +192,9 @@ Volunteers and organizations can create new accounts on our website by providing
 - [As a volunteer, I want to display the badges I receive for my previous accomplishments on my profile.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/22)
 - [As a volunteer, I want to be able to login to my profile using my username (or email) and password so I can access my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/23)
 - [As a volunteer, I want to be able to reset my account password via email if forgot my username and/or password so I can re-gain access to my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/24)
-  --- 
+
+  ---  
+
 - [As an organization, I want to be able to create an account with an organization name, email, and password.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/25)
 - [As an organization, I want to login to my organization's account using my organization name (or email) and password.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/26)
 - [As an organization, I want to reset my account password via email if I forgot my password so I can regain access to my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/27)
