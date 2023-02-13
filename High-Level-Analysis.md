@@ -6,7 +6,7 @@
 
 ## Volunteers
 Volunteers can use our app to discover on volunteer organizations and opportunities which they can join. They can create profiles that list their relevant information and achievements, in the form of badges. Volunteers will be able to subscribe to specific organizations that they are interested in. They can also message representatives from organizations as well as other volunteers. 
-<table>
+<table style="width:100%">
     <tr>
         <th>Name:</th>
         <td>Lisa</td>
