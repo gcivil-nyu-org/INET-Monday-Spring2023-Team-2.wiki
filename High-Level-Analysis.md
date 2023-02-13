@@ -182,10 +182,11 @@ Administrators will be responsible for moderating user-generated content to make
 
 # Epics
 
-## Account Management - Volunteer/Organization
+## [HIGH]Account Management - Volunteer/Organization
 
 Volunteers and organizations can create new accounts on our website by providing an email and password. Using this email and password, our users can login to their accounts, view their profile, and customize their profile; if they forget their password and/or username they can reset their information using the provided email.  
 
+### Volunteer
 - [As a volunteer, I want to be able to create an account so I can store my accomplishments and interact with organizations.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/8)
 - [As a volunteer, I want to customize my profile so other users can learn more about me.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/7)
 - [As a volunteer, I can remove my profile for good so I can cease participation in the application.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/21)
@@ -193,12 +194,68 @@ Volunteers and organizations can create new accounts on our website by providing
 - [As a volunteer, I want to be able to login to my profile using my username (or email) and password so I can access my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/23)
 - [As a volunteer, I want to be able to reset my account password via email if forgot my username and/or password so I can re-gain access to my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/24)
 
-  ---  
 
+### Organization
 - [As an organization, I want to be able to create an account with an organization name, email, and password.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/25)
 - [As an organization, I want to login to my organization's account using my organization name (or email) and password.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/26)
 - [As an organization, I want to reset my account password via email if I forgot my password so I can regain access to my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/27)
 - [As an organization, I want to be able to customize my profile by providing more detailed information about our organization.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/28)
 
+## [HIGH]Browse/Filter/Sign up for Opportunities - Volunteer
+- As a volunteer, I want to search and filter for specific opportunities based on organization, map location, charity rating and etc.
+- As a volunteer, I want to sign up for specific opportunities.
+- As a volunteer, I want to remove job i don’t like from filtered search results for good.
+- As a volunteer, I want to read organization profiles.
+- As a volunteer, I want to read volunteer opportunity descriptions to determine whether or not a particular opportunity is right for me.
+
+
+## [HIGH]Manage Opportunities - Organization
+- As an organization, I want to post new volunteer opportunities as I create my profile.
+- As an organization, I want to post new volunteer opportunities.
+- As an organization, I want to update and delete posted volunteer opportunities.
+
+
+
+## [HIGH]Messaging other Users - Volunteers/Organization-High
+### Volunteer
+- As a volunteer, I want to be able to reach out to other volunteers and directly message them on the site
+- As a volunteer, I want to be able to message a coordinator of an event that I signed up for
+- As a volunteer, I want to be able to reach out to organizations that I follow by directly messaging them
+- As a volunteer, I want to be able to view past conversations I had
+- As a volunteer, I want to be able to be notified when someone has messaged me
+- As a volunteer, I want to be able to delete a conversation
+- As a volunteer, I want to be able to block a user from messaging me
+
+### Organization
+- As an organization, I want to be able to reach out to the volunteers who have signed up for an event I posted and coordinate with them directly on the app
+- As an organization, I want to be able to view my previous conversations
+- As an organization, I want to be able to delete a conversation
+- As an organization, I want to be able to block a user from messaging me
+
+## [MED]Engagement- Organization/Volunteer
+
+### Volunteer
+Volunteers can follow and subscribe to organizations they like, and a curated newsletter will be sent.
+
+- As a volunteer, I want to save opportunities I like and follow organizations I like.
+- As a volunteer, I want to view the incoming volunteering events I signed up for (on a calendar?) on my profile page and set up reminders if necessary
+
+### Organization
+Organizations should be able to track the number of volunteer applications.
+
+- As an organization, I want to view current opportunities that I have posted for volunteers to sign up for on my dashboard.
+- As an organization, I can view a list of volunteers who have volunteered for us in order to track which volunteers are most engaged.
+- As an organization, I can break down that information further and view details of each volunteer–when they volunteered, how long, feedback associated with them.
+
+
+## [MED]Provide Feedback - Organization/Volunteer
+The organization will be able to leave a rating and comments for the volunteer for the service they provided. The volunteer will be able to provide the same feedback for the organization about the event.
+### Volunteer
+- As a volunteer, I want to be able to provide ratings for the event held by the organization.
+- As a volunteer, I want to be able to also provide feedback on the event and the organization.
+
+### Organization
+- As an organization, I want to be able to review the volunteers based on rating out of 5.
+- As an organization, I want to be able to provide comments and suggestions for the assistance they provide.
 
 
