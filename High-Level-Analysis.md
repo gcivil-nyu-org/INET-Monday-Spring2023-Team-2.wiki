@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-![Context Diagram Template (4)](https://user-images.githubusercontent.com/43869961/218537340-444f821e-62f9-4dc7-a7c4-ea98e4014a3b.jpg)
+![Context Diagram Template (5)](https://user-images.githubusercontent.com/43869961/218537520-a7429a6d-98a1-4dca-abdb-60dc3e4e40be.jpg)
 
 
 # User Personas
@@ -181,3 +181,22 @@ Administrators will be responsible for moderating user-generated content to make
 
 
 # Epics
+
+## Account Management - Volunteer/Organization
+
+Volunteers and organizations can create new accounts on our website by providing an email and password. Using this email and password, our users can login to their accounts, view their profile, and customize their profile; if they forget their password and/or username they can reset their information using the provided email.  
+
+- [As a volunteer, I want to be able to create an account so I can store my accomplishments and interact with organizations.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/8)
+- [As a volunteer, I want to customize my profile so other users can learn more about me.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/7)
+- [As a volunteer, I can remove my profile for good so I can cease participation in the application.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/21)
+- [As a volunteer, I want to display the badges I receive for my previous accomplishments on my profile.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/22)
+- [As a volunteer, I want to be able to login to my profile using my username (or email) and password so I can access my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/23)
+- [As a volunteer, I want to be able to reset my account password via email if forgot my username and/or password so I can re-gain access to my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/24)
+  
+- [As an organization, I want to be able to create an account with an organization name, email, and password.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/25)
+- [As an organization, I want to login to my organization's account using my organization name (or email) and password.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/26)
+- [As an organization, I want to reset my account password via email if I forgot my password so I can regain access to my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/27)
+- [As an organization, I want to be able to customize my profile by providing more detailed information about our organization.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/28)
+
+
+
