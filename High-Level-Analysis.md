@@ -286,3 +286,9 @@ The administrator will be able to moderate the comment received from both the vo
 - Login with LinkedIn, Google and etc.
 - Parsing Resume.
 - User click tracking buttons.
+
+
+![Activity Diagram](https://user-images.githubusercontent.com/42898661/218558140-e4fcca4d-bf61-4d7d-8e8b-4f6ef8178745.jpg)
+
+![Activity Diagram-2](https://user-images.githubusercontent.com/42898661/218558162-ac8a617d-e2ad-434f-8dfc-7095aee8bc67.jpg)
+
