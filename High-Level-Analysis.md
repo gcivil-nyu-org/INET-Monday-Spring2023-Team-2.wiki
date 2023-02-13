@@ -255,7 +255,25 @@ The organization will be able to leave a rating and comments for the volunteer f
 - As a volunteer, I want to be able to also provide feedback on the event and the organization.
 
 ### Organization
-- As an organization, I want to be able to review the volunteers based on rating out of 5.
+- As an organization, I want to be able to review the volunteers based on a rating out of 5.
 - As an organization, I want to be able to provide comments and suggestions for the assistance they provide.
 
 
+## [MED]Tracking Hours - Volunteer
+- As a volunteer, I can see how many hours I've logged per organization to verify/fulfill an hours requirement.
+
+## [LOW]Account Management - Administrator
+- As an administrator, I want to manage organization profiles and posted opportunities and user profiles.
+- As an administrator, I want to be able to verify whether certain accounts are fraudulent and ban them.
+- As an administrator, I want to be able to grant organization-verified status.
+
+## [LOW]Content Moderation - Administrator
+The administrator will be able to moderate the comment received from both the volunteer and organization.
+- As an administrator, I should be able to view all ratings and feedback provided by the organizations and volunteers.
+- As an administrator, I want to be able to review any feedback reported by the users (organization and volunteers).
+
+## [LOW]Data Collection - Administrator
+- As an account manager, I want to collect user data and behavior including but not limited to click tracking.
+
+## [LOW]Tech Support - Administrator
+- As an administrator, I want to provide technical support to needed organizations and volunteers.
