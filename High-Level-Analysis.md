@@ -182,7 +182,7 @@ Administrators will be responsible for moderating user-generated content to make
 
 # Epics
 
-## [HIGH]Account Management - Volunteer/Organization
+## [HIGH][Account Management](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/2) - Volunteer/Organization
 
 Volunteers and organizations can create new accounts on our website by providing an email and password. Using this email and password, our users can login to their accounts, view their profile, and customize their profile; if they forget their password and/or username they can reset their information using the provided email.  
 
@@ -201,7 +201,7 @@ Volunteers and organizations can create new accounts on our website by providing
 - [As an organization, I want to reset my account password via email if I forgot my password so I can regain access to my account.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/27)
 - [As an organization, I want to be able to customize my profile by providing more detailed information about our organization.](https://github.com/gcivil-nyu-org/inet-monday-spring2023-team-2/issues/28)
 
-## [HIGH]Browse/Filter/Sign up for Opportunities - Volunteer
+## [HIGH][Browse/Filter/Sign up for Opportunities](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/10) - Volunteer
 - As a volunteer, I want to search and filter for specific opportunities based on organization, map location, charity rating and etc.
 - As a volunteer, I want to sign up for specific opportunities.
 - As a volunteer, I want to remove job i don’t like from filtered search results for good.
@@ -209,14 +209,14 @@ Volunteers and organizations can create new accounts on our website by providing
 - As a volunteer, I want to read volunteer opportunity descriptions to determine whether or not a particular opportunity is right for me.
 
 
-## [HIGH]Manage Opportunities - Organization
+## [HIGH][Manage Opportunities](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/15) - Organization
 - As an organization, I want to post new volunteer opportunities as I create my profile.
 - As an organization, I want to post new volunteer opportunities.
 - As an organization, I want to update and delete posted volunteer opportunities.
 
 
 
-## [HIGH]Messaging other Users - Volunteers/Organization-High
+## [HIGH][Messaging other Users](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/17) - Volunteers/Organization-High
 ### Volunteer
 - As a volunteer, I want to be able to reach out to other volunteers and directly message them on the site
 - As a volunteer, I want to be able to message a coordinator of an event that I signed up for
@@ -232,7 +232,7 @@ Volunteers and organizations can create new accounts on our website by providing
 - As an organization, I want to be able to delete a conversation
 - As an organization, I want to be able to block a user from messaging me
 
-## [MED]Engagement- Organization/Volunteer
+## [MED][Engagement](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/16)- Organization/Volunteer
 
 ### Volunteer
 Volunteers can follow and subscribe to organizations they like, and a curated newsletter will be sent.
@@ -248,7 +248,7 @@ Organizations should be able to track the number of volunteer applications.
 - As an organization, I can break down that information further and view details of each volunteer–when they volunteered, how long, feedback associated with them.
 
 
-## [MED]Provide Feedback - Organization/Volunteer
+## [MED][Provide Feedback](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/18) - Organization/Volunteer
 The organization will be able to leave a rating and comments for the volunteer for the service they provided. The volunteer will be able to provide the same feedback for the organization about the event.
 ### Volunteer
 - As a volunteer, I want to be able to provide ratings for the event held by the organization.
@@ -259,21 +259,30 @@ The organization will be able to leave a rating and comments for the volunteer f
 - As an organization, I want to be able to provide comments and suggestions for the assistance they provide.
 
 
-## [MED]Tracking Hours - Volunteer
+## [MED][Tracking Hours](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/20) - Volunteer
 - As a volunteer, I can see how many hours I've logged per organization to verify/fulfill an hours requirement.
 
-## [LOW]Account Management - Administrator
+## [LOW][Account Management](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/12) - Administrator
 - As an administrator, I want to manage organization profiles and posted opportunities and user profiles.
 - As an administrator, I want to be able to verify whether certain accounts are fraudulent and ban them.
 - As an administrator, I want to be able to grant organization-verified status.
 
-## [LOW]Content Moderation - Administrator
+## [LOW][Content Moderation](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/19) - Administrator
 The administrator will be able to moderate the comment received from both the volunteer and organization.
 - As an administrator, I should be able to view all ratings and feedback provided by the organizations and volunteers.
 - As an administrator, I want to be able to review any feedback reported by the users (organization and volunteers).
 
-## [LOW]Data Collection - Administrator
+## [LOW][Data Collection](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/13) - Administrator
 - As an account manager, I want to collect user data and behavior including but not limited to click tracking.
 
-## [LOW]Tech Support - Administrator
+## [LOW][Tech Support](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/14) - Administrator
 - As an administrator, I want to provide technical support to needed organizations and volunteers.
+
+## [LOW][Nice to Haves](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/issues/9) - Organization/Volunteer
+- Donation function.
+- Lectures and tutorials on social connections.
+- As an organization, I want to read volunteer profiles and potentially search for volunteers.
+- Scrap actual existing job description from other websites.
+- Login with LinkedIn, Google and etc.
+- Parsing Resume.
+- User click tracking buttons.
