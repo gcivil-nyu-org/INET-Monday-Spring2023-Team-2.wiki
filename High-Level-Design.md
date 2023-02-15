@@ -26,10 +26,10 @@ sequenceDiagram
         DB ->> DS: User added
         deactivate DB
         DS ->> RP: Register sussess
-        deactivate RP
+        deactivate DS
         RP -->> RP: Redirect to Login page
     
     end
-    deactivate DS
+deactivate RP
 ```
 
