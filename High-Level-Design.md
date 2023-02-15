@@ -24,13 +24,12 @@ sequenceDiagram
         DB ->> DS: No
         DS ->> DB: Add user
         DB ->> DS: User added
+        deactivate DB
         DS ->> RP: Register sussess
+        deactivate RP
         RP -->> RP: Redirect to Login page
     
     end
-    
-		deactivate RP
-		deactivate DS
-		deactivate DB
+    deactivate DS
 ```
 
