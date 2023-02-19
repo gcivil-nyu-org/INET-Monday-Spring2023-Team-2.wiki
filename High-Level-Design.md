@@ -185,6 +185,5 @@ sequenceDiagram
 		deactivate P
 		
 ```
-## Deployment UML Diagram
-
+#Deployment UML Diagram
 [Profile Management Deployment UML Diagram.pdf](https://github.com/gcivil-nyu-org/INET-Monday-Spring2023-Team-2/files/10777475/Profile.Management.Deployment.UML.Diagram.pdf)
