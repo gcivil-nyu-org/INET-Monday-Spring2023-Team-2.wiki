@@ -1,4 +1,5 @@
 
+
 ## Register
 
 ```mermaid
@@ -8,6 +9,7 @@ sequenceDiagram
     participant LP as Login Page
     participant DS as Django Server
     participant DB as Database
+    
     User ->> RP: Enter details
     activate RP
     RP -->> RP: Validation
@@ -32,6 +34,84 @@ sequenceDiagram
 		deactivate RP
 		
 ```
+
+
+## Login
+
+```mermaid
+sequenceDiagram
+    actor User
+    participant LP as Login Page
+    participant PP as Profile Page
+    participant DS as Django Server
+    participant DB as Database
+    User ->> PP: Click login
+    activate PP
+    PP ->> LP: Redirect to Login page
+    deactivate PP
+    User ->> LP: Enter details
+    activate LP
+    LP -->> LP: Validation
+    activate DS
+    LP ->> DS: Submit details
+    DS -->> DS: Validation
+    DS ->> DB: Check if user exists
+    activate DB
+    alt user exists
+    		DB ->> DS: Yes
+        DS ->> LP: ERROR: User already exists
+    else user doesn't exist
+        DB ->> DS: No
+        deactivate DB
+        DS ->> LP: Login success
+        deactivate DS
+        
+        deactivate LP
+        LP ->> PP: Redirect to Job Board page
+    end
+		
+```
+
+
+
+## Reset Password
+
+```mermaid
+sequenceDiagram
+    actor User
+    participant LP as Login Page
+    participant DS as Django Server
+    participant DB as Database
+
+    User ->> LP: Reset password
+    activate LP
+    User ->> LP: Re-enter email address
+    LP -->> LP: Validation
+    LP ->> DS: Submit address
+    activate DS
+    DS -->> DS: Validation
+    DS ->> DB: Check if email exists
+    activate DB
+    alt email doesn't exists
+    		DB ->> DS: No
+        DS ->> LP: ERROR: Email doesn't exists
+    else email exist
+        DB ->> DS: Yes
+        
+        DS ->> User: Send reset email
+        User ->> DS: New password
+        DS -->> DS: Validation
+        DS ->> DB: Update password
+        deactivate DB
+        DS ->> LP: Login success
+        deactivate DS
+        
+        deactivate LP
+    end
+		
+```
+
+
 
 
 
@@ -105,4 +185,3 @@ sequenceDiagram
 		deactivate P
 		
 ```
-
