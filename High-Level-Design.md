@@ -1,5 +1,8 @@
 
 
+# Sequence Diagram
+
+
 ## Register
 
 ```mermaid
@@ -158,19 +161,22 @@ sequenceDiagram
 
 
 
-## Post a job(draft)
+## Job Board
 
 ```mermaid
 sequenceDiagram
-    actor User as Organization User
-    participant P as Hire Page
+    actor Org as Organization
     participant CB as Chatbox
+    participant JB as Job Board
     participant DS as Django Server
     participant DB as Database
-    User ->> P: Enter job details
-    activate P
-    P -->> P: Validation
-    P ->> DS: Submit details
+    actor Vol as Volunteer
+    
+    note over Org, Vol: Organization post a job
+    Org ->> JB: Enter job details
+    activate JB
+    JB -->> JB: Validation
+    JB ->> DS: Submit details
     activate DS
     DS -->> DS: Validation
     DS ->> DB: Add job to database
@@ -178,14 +184,49 @@ sequenceDiagram
     DS ->> DB: Query volunteers with similar background
     DB ->> DS: Volunteer dataset
     deactivate DB
-    DS ->> P: Show recommended volunteers
+    DS ->> JB: Show recommended volunteers
     deactivate DS
-    User ->> P: Make connection
-    P ->> CB: Create chatroom with volunteers
-		deactivate P
+    Org ->> JB: Make connection
+    JB ->> CB: Create chatroom with volunteers
+    activate CB
+    Org -->> CB: Chat with volunteers
+    Vol -->> CB: Chat with organization
+    deactivate CB
+    
+    note over Org, Vol: Volunteer job searching
+    Vol ->> JB: Search job
+    JB ->> DS: Submit job filters
+    activate DS
+    DS -->> DS: Validation
+    DS ->> DB: Submit job filters
+    activate DB
+    DB ->> DS: Search results
+    DS ->> JB: Display results
+    
+    Vol ->> JB: Select job
+    JB ->> CB: Create chatroom with organizaition
+    activate CB
+    Vol -->> CB: Chat with organization
+    Org -->> CB: Hire volunteer
+    Vol -->> CB: Confirm
+    CB ->> DS: Volunteer key, job key tuple
+    deactivate CB
+    DS ->> DB: Update DB
+    deactivate DB
+    DS ->> Org: Notify organization
+    deactivate DS
+    Org -->> Vol: Follow ups
+    
+    
+    
+    
+		deactivate JB
 		
 ```
-## Deployment UML Diagram
+
+
+
+# Deployment Diagram
 
 ![Profile Management Deployment UML Diagram](https://user-images.githubusercontent.com/42898661/219963893-9ec98cf3-e185-4d00-93c2-b90d99f24e83.jpeg)
 
